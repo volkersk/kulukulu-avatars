@@ -20,3 +20,21 @@ Where the title is set:
 - Cursor personas: `.cursor/agents/NAME.md` in kulukulu-learning-web.
 - Orca: `.claude/orca/bin/orca-common.sh` in kulukulu-learning-web.
 - Jelly: in its own setup.
+- Crab, Skipper, Nautilus, Narwhal, Octopus, Marlin, Seahorse and Dolphin: in
+  each bot's own `SOUL.md` (listed below).
+
+## Orca app bots
+
+Each picture is the bot's avatar in the Orca app (its mascot), on a transparent
+background.
+
+| Picture | Bot | Job title |
+| --- | --- | --- |
+| `crab.png` | Crab | workflow coach |
+| `skipper.png` | Skipper | release manager |
+| `nautilus.png` | Nautilus | technical writer |
+| `narwhal.png` | Narwhal | ops engineer |
+| `octopus.png` | Octopus | data analyst |
+| `marlin.png` | Marlin | SEO specialist |
+| `seahorse.png` | Seahorse | bookkeeper |
+| `dolphin.png` | Dolphin | marketer |
